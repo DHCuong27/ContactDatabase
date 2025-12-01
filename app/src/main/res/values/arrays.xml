@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="avatar_names">
+        <item>Boy</item>
+        <item>Girl</item>
+    </string-array>
+</resources>
